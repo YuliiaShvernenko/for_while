@@ -1,10 +1,11 @@
+lst = [1, 2, 3, 4, 5]
 if not lst:
     result = 0
 else:
-    last_el = lst[-1]
-    for el in lst:
-      if lst.index(el) % 2 != 0:
-        lst.remove(el)
+    sum = 0
+    for i, el in enumerate(lst):
+      if i % 2 == 0:
+        sum += el
         continue
-    result = sum(lst) * last_el
-
+    result = sum * lst[-1]
+print(result)
